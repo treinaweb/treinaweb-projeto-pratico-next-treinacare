@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #edf3f3;
+  --foreground: #151515;
+  --primary: #151515;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #151515;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --muted: #f4f4f5;
+  --muted-foreground: #5b5f5f;
+  --accent: #2b6f71;
+  --accent-foreground: #ffffff;
+  --popover: #ffffff;
+  --popover-foreground: #151515;
+  --card: #ffffff;
+  --card-foreground: #151515;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #151515;
+  --radius: 0.5rem;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius: var(--radius);
+  --font-sans: 'Syne', sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --primary: #ededed;
+  --primary-foreground: #0a0a0a;
+  --secondary: #27272a;
+  --secondary-foreground: #ededed;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --muted: #27272a;
+  --muted-foreground: #a1a1aa;
+  --accent: #2b6f71;
+  --accent-foreground: #ffffff;
+  --popover: #0a0a0a;
+  --popover-foreground: #ededed;
+  --card: #0a0a0a;
+  --card-foreground: #ededed;
+  --border: #27272a;
+  --input: #27272a;
+  --ring: #ededed;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Syne', sans-serif;
+}
+
+/* Estilos de tipografia */
+h1, .h1, .text-h1 {
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 40px;
+  color: #2F3131;
+  font-family: 'Syne', sans-serif;
+}
+
+h2, .h2, .text-h2 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: #2F3131;
+  font-family: 'Syne', sans-serif;
+}
+
+h3, .h3, .text-h3 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #2F3131;
+  font-family: 'Syne', sans-serif;
+}
+
+.body1, .text-body1 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #5B5F5F;
+  font-family: 'Syne', sans-serif;
+}
+
+.body2, .text-body2 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5D5E5E;
+  font-family: 'Syne', sans-serif;
+}
+
+* {
+  border-color: var(--border);
 }
