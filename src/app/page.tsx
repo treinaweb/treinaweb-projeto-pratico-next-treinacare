@@ -1,6 +1,10 @@
+"use client";
+
+
 import Header from "@/components/Header";
 import SectionHeader from "@/components/SectionHeader";
-import AppointmentCard from "@/components/AppointmentCard";
+import AppointmentCard, { AppointmentCardProps } from "@/components/AppointmentCard";
+import SpecialtyFilter from "@/components/SpecialtyFilter";
 
 const doctors = [
   {
@@ -23,13 +27,13 @@ const doctors = [
   }
 ]
 
-const appointments = [
+const appointments: AppointmentCardProps[] = [
   {
     id: "1",
     doctor: doctors[0],
     date: "15 de Maio",
     time: "10:00",
-    status: "Finalizado"
+    status: "finalizado"
   },
   {
     id: "2",
@@ -65,6 +69,7 @@ export default function Home() {
       ))}
     </div>
     <SectionHeader title="Médicos Disponíveis" />
+    <SpecialtyFilter />
    </div>
   );
 }

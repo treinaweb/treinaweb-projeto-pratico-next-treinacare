@@ -2,12 +2,12 @@ import { Doctor } from '../types/doctor';
 import Link from "next/link";
 
 
-interface AppointmentCardProps {
+export interface AppointmentCardProps {
   id: string;
   doctor: Doctor;
   date: string;
   time: string;
-  status: 'aberto | finalizado';
+  status: 'aberto' | 'finalizado';
 }
 
 export default function AppointmentCard({id, doctor, date, time, status}: AppointmentCardProps) {
