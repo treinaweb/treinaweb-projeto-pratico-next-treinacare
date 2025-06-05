@@ -10,7 +10,6 @@ export default function SpecialtyFilter({
   specialties, 
   onFilterChange,
   selectedSpecialty} : SpecialtyFilterProps) {
-    specialties = ['cardiologia', 'dermatologia', 'endocrinologia', 'gastroenterologia', 'neurologia', 'oftalmologia', 'ortopedia', 'pediatria', 'psiquiatria', 'reumatologia'];
   return (
     <div className="mb-4 overflow-hidden">
       <div className="flex overflow-x-auto pb-3 scrollbar-hide -mx-4 px-4 sm:flex sm:flex-wrap sm:justify-center">
