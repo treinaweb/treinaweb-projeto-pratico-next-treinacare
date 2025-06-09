@@ -1,36 +1,15 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#### Lista de commits
 
-## Getting Started
+| Commit | Link |
+| :-- | :-- |
+| Initial commit from Create Next App | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/9ed935e7226f361702557d933d66f6169d60f856.zip) |
+| Config. ambiente next | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/87066e8d644c99b266b4ff7eba590791a62b75b2.zip) |
+| config. tailwind | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/488956ae2653cb0861be970d90c36aea996715ea.zip) |
+| create header component | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/6da80cc403f53a75fc2fd99e84fdb0c29add7f30.zip) |
+| componente appointment | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/3e31dad59234ebcf691037e6267feea9a3cf45a1.zip) |
+| shadcn | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/74880f42c33172fbf9e2994fdad9338113ed64d0.zip) |
+| componente filtro de especialidades | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/0a2b6484a6b8df0bee0fa9df6aebe2d3f462b610.zip) |
+| tela agendamento | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/8b4f8ea2eace0e0fd6864689896b4e3aa4d96055.zip) |
+| ambiente prisma | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/79325d19036f6f00fcef0720b1ba949e1fa50b30.zip) |
+| projeto final | [Download](https://github.com/treinaweb/treinaweb-projeto-pratico-next-treinacare/archive/refs/heads/main.zip) |
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
