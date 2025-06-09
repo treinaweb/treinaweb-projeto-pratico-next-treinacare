@@ -7,14 +7,15 @@ export interface AppointmentCardProps {
   doctor: Doctor;
   date: string;
   time: string;
-  status: 'aberto' | 'finalizado';
+  status: string;
 }
+
 
 export default function AppointmentCard({id, doctor, date, time, status}: AppointmentCardProps) {
   return (
     <div key={id} className="flex bg-white rounded-lg p-3 mb-3 shadow-sm">
       <div className="w-16 h-16 rounded-full overflow-hidden mr-4">
-        <Link href={`/doctors/${id}`}>
+        <Link href={`/doctors/${doctor.id}`}>
          <img
           src={doctor.profilePicture}
           alt={doctor.name}
@@ -23,7 +24,7 @@ export default function AppointmentCard({id, doctor, date, time, status}: Appoin
       </div>
       <div className="flex flex-col justify-center flex-1">
         <h3 className="font-medium">
-          <Link href={`/doctors/${id}`} className="text-primary">
+          <Link href={`/doctors/${doctor.id}`} className="text-primary">
             {doctor.name}
           </Link>
         </h3>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Syne } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
+import SessionProvider from "@/components/providers/SessionProvider";
 
 const syne = Syne({
   subsets: ["latin"],
@@ -23,10 +24,12 @@ export default function RootLayout({
       <body
         className={`${syne.className} antialiased`}
       >
+        <SessionProvider>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
          {children}
          <Footer />
         </div>
+        </SessionProvider>
       </body>
     </html>
   );
